@@ -5,3 +5,5 @@ PyQt6-QtSvg>=6.4.0
 reportlab>=3.6.0
 matplotlib>=3.5.0
 pyinstaller>=5.0.0
+chess>=1.9.0
+python-docx>=0.8.11
