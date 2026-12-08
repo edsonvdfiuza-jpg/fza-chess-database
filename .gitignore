@@ -1,0 +1,28 @@
+# Bancos PGN (grandes / direitos autorais)
+*.pgn
+
+# Builds e pacotes gerados
+build/
+build_*/
+dist/
+pacote/
+output/
+tmp/
+__pycache__/
+*.log
+
+# Versões antigas e scripts de rascunho
+Antigas versões/
+pgn_database_qt - V*.py
+_append_part*.py
+_pdf_lista.py
+montar_pacote_teste.py
+
+# Projeto publicado à parte (fza-leitor)
+leitor_mobile/
+
+# Configurações locais
+.claude/
+.pgn_merger_sf.txt
+*.lnk
+desktop.ini
